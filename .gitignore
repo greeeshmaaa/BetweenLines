@@ -2,3 +2,7 @@ echo "venv/" >> .gitignore
 echo "node_modules/" >> .gitignore
 echo "*.pyc" >> .gitignore
 echo "__pycache__/" >> .gitignore
+echo "backend/venv/" >> .gitignore
+echo "frontend/node_modules/" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
